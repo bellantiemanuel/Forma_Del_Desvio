@@ -1,6 +1,6 @@
 # Voluntad Desviada — Sistema Generativo Audiovisual
 
-**Voluntad Desviada** es un proyecto de arte generativo que traduce caminatas aleatorias en el plano bidimensional en estructuras sonoras y visuales en tiempo real. El sistema combina matemáticas, síntesis digital y visualización algorítmica para producir una obra donde el movimiento espacial se transforma directamente en sonido.
+**La Forma del Desvío** es un proyecto de arte generativo que traduce caminatas aleatorias en el plano bidimensional en estructuras sonoras y visuales en tiempo real. El sistema combina matemáticas, síntesis digital y visualización algorítmica para producir una obra donde el movimiento espacial se transforma directamente en sonido.
 
 ---
 
@@ -123,7 +123,7 @@ Proyecto de uso artístico y educativo. Consultar licencia del repositorio para 
 
 ## Autor
 
-Proyecto desarrollado como investigación en arte generativo audiovisual y matemáticas aplicadas al sonido.
+Proyecto desarrollado como investigación en arte generativo audiovisual y matemática aplicadas al sonido.
 
 Emanuel Bellanti
 Universidad Nacional de las Artes
